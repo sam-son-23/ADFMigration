@@ -1,0 +1,6 @@
+{
+	"name": "ir-migration-projectone",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
