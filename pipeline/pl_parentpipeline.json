@@ -24,11 +24,12 @@
 					"dataset": {
 						"referenceName": "DB_SQLSERVER_LKUP",
 						"type": "DatasetReference"
-					}
+					},
+					"firstRowOnly": false
 				}
 			},
 			{
-				"name": "ForEach1",
+				"name": "ForEachSQLTable",
 				"type": "ForEach",
 				"dependsOn": [
 					{
@@ -40,17 +41,29 @@
 				],
 				"userProperties": [],
 				"typeProperties": {
+					"items": {
+						"value": "@activity('LKUP_SQLTABLE_WATERMARKDW').output.value",
+						"type": "Expression"
+					},
 					"activities": [
 						{
-							"name": "Execute Pipeline1",
+							"name": "exec_sql_incremental_pipeline",
 							"type": "ExecutePipeline",
 							"dependsOn": [],
 							"policy": {
 								"secureInput": false
 							},
-							"userProperties": [],
+							"userProperties": [
+								{
+									"name": "table"
+								}
+							],
 							"typeProperties": {
-								"waitOnCompletion": true
+								"pipeline": {
+									"referenceName": "pl_childpipelineincremental",
+									"type": "PipelineReference"
+								},
+								"waitOnCompletion": false
 							}
 						}
 					]
