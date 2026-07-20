@@ -1,0 +1,24 @@
+{
+	"name": "DB_SQLSERVER_LKUP",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "Samson\\SQLEXPRESS",
+			"database": "RetailDW_Dev",
+			"encrypt": "False",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "SA",
+			"pooling": "False",
+			"multipleActiveResultSets": "False",
+			"commandTimeout": "0",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIyZThlNTI2MS1iNWE5LTQ4YzEtYjU3MS05YjMyMWUzYmJkZWIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "ir-migration-projectone",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
