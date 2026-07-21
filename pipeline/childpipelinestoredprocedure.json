@@ -1,0 +1,17 @@
+{
+	"name": "childpipelinestoredprocedure",
+	"properties": {
+		"parameters": {
+			"TableSchema": {
+				"type": "string"
+			},
+			"TableName": {
+				"type": "string"
+			},
+			"WaterMarkColumn": {
+				"type": "string"
+			}
+		},
+		"annotations": []
+	}
+}
