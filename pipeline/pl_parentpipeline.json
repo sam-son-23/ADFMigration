@@ -23,7 +23,11 @@
 					},
 					"dataset": {
 						"referenceName": "DB_SQLSERVER_LKUP",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"schemaname": "@item().TableSchema",
+							"tablename": "@item().TableName"
+						}
 					},
 					"firstRowOnly": false
 				}
@@ -45,6 +49,7 @@
 						"value": "@activity('LKUP_SQLTABLE_WATERMARKDW').output.value",
 						"type": "Expression"
 					},
+					"isSequential": false,
 					"activities": [
 						{
 							"name": "exec_sql_incremental_pipeline",
