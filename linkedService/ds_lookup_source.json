@@ -1,0 +1,24 @@
+{
+	"name": "ds_lookup_source",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "Samson\\SQLEXPRESS",
+			"database": "RetailDW_Dev",
+			"encrypt": "False",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "Sa",
+			"pooling": "False",
+			"multipleActiveResultSets": "False",
+			"commandTimeout": "0",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJkMjVhODllMy1lZWEyLTQ5YmQtOGY4Ni0zNGZiODE0ZTE1ZTkiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "ir-migration-projectone",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
